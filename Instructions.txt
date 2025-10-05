@@ -1,0 +1,6 @@
+Open a Java IDE
+Create a new Project
+create a new class under src
+copy and paste the contents of the java file (or simply open the java file using a Java IDE)
+try the start and goal states given in the report
+You should obtain the same results in the report
